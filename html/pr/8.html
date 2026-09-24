@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      
+        
+        ul{
+            list-style: none;
+            text-align: center;
+            background-color: aqua;
+            border-radius: 20px;
+            
+        }
+        ul li{
+            display: inline-block;
+            padding: 20px 30px;
+
+
+
+        }
+        ul li a{
+            text-decoration: none;
+
+        }
+        
+            #sec1{
+              
+                display:flex;
+                overflow: hidden;
+                
+             
+                
+              
+            }
+            .box1{
+            
+            width: 50%;
+            height: 300px;
+            background-image: url("https://demo.w3layouts.com/demos_new/template_demo/20-06-2017/elite_shoppy-demo_Free/1660570665/web/images/bottom1.jpg");
+             border: 2px solid;
+             border-radius: 20px; 
+            margin: 50px 20px 20px 20px;
+            transform: translate scaleX(0);
+            transition: 0.1s;
+         
+               }
+               .box1:hover{
+                transform: scalex(0.8);
+               }
+
+               .box2{
+           
+            width: 50%;
+            height: 300px;
+             background-image: url("https://demo.w3layouts.com/demos_new/template_demo/20-06-2017/elite_shoppy-demo_Free/1660570665/web/images/bottom2.jpg");
+            border: 2px solid;
+            border-radius: 20px; 
+            margin: 50px 20px 20px 20px;
+             transform: translate scaleX(0);
+            transition: 0.1s;
+               }
+         .box2:hover{
+                transform: scalex(0.8);
+         }
+         #sec2{
+            display: flex;
+           
+            
+         }
+         .box3{
+            width: 50%;
+            height: 300px;
+            border: 2px solid;
+             margin: 50px 20px 20px 20px;
+             border-radius:20px;
+             background-color: aqua;
+             
+     }
+     .right{
+            height: 100%;
+            width: 100%;
+            background-color:rgba(188, 190, 190, 0.5);
+            transform:translate(100%,-100%);
+            transition: 0.5s;
+
+     }
+        .box3:hover .right{
+            transform: translate(0%,0%);
+           
+        }
+        
+         
+       
+         
+          .box4{
+            width: 50%;
+            height: 300px;
+            border: 2px solid;
+             margin: 50px 20px 20px 20px;
+             border-radius:20px;
+            
+         }
+         
+         
+         
+
+    
+        
+    </style>
+</head>
+<body>
+    <ul>
+        <li><a href="">home</a></li>
+          <li><a href="">about</a></li>
+            <li><a href="">contect</a></li>
+              <li><a href="">help</a></li>
+        </li>
+
+    </ul>
+    <section id="sec1">
+        <div class="box1">1</div>
+        <div class="box2">2</div>
+        
+    </section>
+    <section id="sec2">
+        <div class="box3">
+            <div class="right"></div>
+            <div class="left"></div>
+        </div>
+        
+
+        <div class="box4">4</div>
+        </select>
+        
+
+
+    
+</body>
+</html>
