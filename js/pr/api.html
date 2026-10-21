@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js"></script>
+    <script src="https://unpkg.com/axios@1.13.2/dist/axios.min.js"></script>
+</head>
+
+<body>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Name</th>
+                <th scope="col">surName</th>
+                <th scope="col">Email</th>
+            </tr>
+        </thead>
+        <tbody id="userTableBody">
+        </tbody>
+    </table>
+    <script>
+
+        const getuser = async () => {
+            const res = await axios.get("https://6ac72b9175a4ce3fe7216841.mockapi.io/user")
+            console.log(res.data)
+
+            for (let user of res.data){
+                console.log(user)
+              let html =
+                `
+                <tr>
+                    <td>${user.id}</td>
+                    <td>${user.name}</td>  
+                    <td>${user.surname}</td>  
+                    <td>${user.email}</td>  
+                </tr>
+                `
+                document.getElementById("userTableBody").innerHTML += html
+            }
+
+        }
+        getuser()
+         
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class A{
+            x = function demo1(){
+                console.log("hello a")
+            }
+        }
+
+        class B extends A{
+            y = function demo2(){
+                console.log("hello b")
+            }
+        }
+        class C extends A{
+            z = function demo(){
+                console.log("hello c")
+            }
+        }
+        class D extends B{
+            w = function demo4(){
+                console.log("hello d")
+            }
+        }
+
+       const user = new D
+       const username = new C
+        user.x()
+        user.y()
+       username.z()
+
+        user.w()
+       
+            </script>
+    
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Bank{
+            blance = 0
+
+           
+            x = function deatils(pin,blance){
+                let Bankname = "ADC"
+                let BankIfsccode ="ADC001AD"
+                let Bankbalnce = blance
+                let Bankpin = pin
+
+                this.blance = blance
+
+
+                 console.log("Bank Name : ",Bankname) 
+                 console.log("IFSC CODE: ",BankIfsccode)  
+                 console.log("balance is : ",Bankbalnce)
+                console.log("pin: ",Bankpin)
+            }
+             y = function deposite(amount){
+                this.blance = this.blance + amount
+
+                 console.log("Deposited amount :", amount);
+            console.log("Updated balance :", this.blance);
+
+                
+           
+       
+
+
+
+             }
+
+
+            
+            
+        } 
+           const jay =new Bank
+           console.log(jay)
+          
+           jay.x(1512,18000)
+           
+       jay.deposite(2000)
+
+       jay.y(200)
+    
+</body>
+</html>
